@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 378496,
-    "path": "\\\\?\\C:\\github\\poiesis\\melbourne-collins-street-heritage-building\\dist\\melbourne-collins-street-heritage-building.10d",
+    "path": "\\/?/<workspace>/poiesis/melbourne-collins-street-heritage-building/dist/melbourne-collins-street-heritage-building.10d",
     "sha256": "49f4d44b6cdcf1d88224a2b51933cdf4db4f9195b3e17927eec65447837fade3"
   },
   "textures": {
