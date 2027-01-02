@@ -2,21 +2,21 @@
   "projection": {
     "active_harmonic_order": 12,
     "bounds_max": [
-      183.75,
-      68.27999877929688,
-      183.75
+      187.40870666503906,
+      69.2708740234375,
+      187.40870666503906
     ],
     "bounds_min": [
-      -183.75,
-      0.0,
-      -183.75
+      -187.40870666503906,
+      -3.0012500286102295,
+      -187.40870666503906
     ],
     "camera_aspect": 1.0,
-    "camera_distance": 739.677490234375,
+    "camera_distance": 754.8984375,
     "camera_fit_margin": 1.0800000429153442,
     "camera_target": [
       0.0,
-      34.13999938964844,
+      33.13481140136719,
       0.0
     ],
     "colors": "canonical-SurfaceReading",
@@ -42,9 +42,9 @@
         0.40824830532073975
       ]
     },
-    "materials": "canonical-MAT1",
+    "materials": "canonical-MAT5",
     "normals": "authored",
-    "requested_camera_distance": 739.677490234375,
+    "requested_camera_distance": 754.8984375,
     "screen_space_ao_available": true,
     "screen_space_ao_radius_m": 0.05000000074505806,
     "screen_space_ao_samples": 12,
@@ -52,69 +52,74 @@
     "shadows_available": true,
     "tangents": "absent-renderer-derived",
     "texture_coordinates": "absent",
-    "triangle_count": 22608,
-    "vertex_count": 11534,
+    "triangle_count": 75216,
+    "vertex_count": 37838,
     "vertical_tan_half_fov": 0.4142135679721832
   },
   "renderer": "QualiaDB webizen-render::VolumetricRenderer / PortalGpu native offscreen path",
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 378496,
-    "path": "\\/?/<workspace>/poiesis/melbourne-collins-street-heritage-building/dist/melbourne-collins-street-heritage-building.10d",
-    "sha256": "49f4d44b6cdcf1d88224a2b51933cdf4db4f9195b3e17927eec65447837fade3"
+    "bytes": 1075264,
+    "path": "\\\\?\\C:\\github\\poiesis\\melbourne-collins-street-heritage-building\\dist\\melbourne-collins-street-heritage-building.10d",
+    "sha256": "84e4e0b2cb52d222a9120208d11a5ad8baabf59fe8eea45dd023670e87ea31d6"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "asset_key": "outputs/melbourne-collins-street-heritage-building.10d",
+    "auto_discovered": true,
+    "hmc_path": "\\\\?\\C:\\github\\poiesis\\melbourne-collins-street-heritage-building\\dist\\melbourne-collins-street-heritage-building.hmc",
+    "hmc_sha256": "22c5cc3b55e7cc6b5cc382b5c818f9c6a4b32792fa9ad33353e1fed648f3673f",
+    "requested": 0,
+    "resident": 0
   },
   "views": [
     {
-      "bytes": 237256,
-      "camera_distance_applied": 739.677490234375,
-      "camera_distance_requested": 739.677490234375,
+      "bytes": 691239,
+      "camera_distance_applied": 754.8984375,
+      "camera_distance_requested": 754.8984375,
       "camera_pitch": 0.2800000011920929,
       "camera_target": [
         0.0,
-        34.13999938964844,
+        33.13481140136719,
         0.0
       ],
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
-      "height": 2048,
-      "sha256": "3556ab2e6c8373c394368f8d3dba66f952265703baa1bef6e5169b740a23a03f",
-      "width": 2048
+      "height": 768,
+      "sha256": "fde0a75d9c0d58603924d90a59325405959e0bc6a2fadefd4d115c950f70557f",
+      "width": 768
     },
     {
-      "bytes": 181283,
-      "camera_distance_applied": 739.677490234375,
-      "camera_distance_requested": 739.677490234375,
+      "bytes": 681976,
+      "camera_distance_applied": 754.8984375,
+      "camera_distance_requested": 754.8984375,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        34.13999938964844,
+        33.13481140136719,
         0.0
       ],
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
-      "height": 2048,
-      "sha256": "f16571195565e021fc218b6b9b7d7c10d6bf6cea403a3784183a6dff69b19653",
-      "width": 2048
+      "height": 768,
+      "sha256": "1fc8b258ad4d721a758fea8019e3bc0e2174b12fd6c55abbe9382e1e91b3ff9e",
+      "width": 768
     },
     {
-      "bytes": 175718,
-      "camera_distance_applied": 739.677490234375,
-      "camera_distance_requested": 739.677490234375,
+      "bytes": 679533,
+      "camera_distance_applied": 754.8984375,
+      "camera_distance_requested": 754.8984375,
       "camera_pitch": 0.11999999731779099,
       "camera_target": [
         0.0,
-        34.13999938964844,
+        33.13481140136719,
         0.0
       ],
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
-      "height": 2048,
-      "sha256": "04665ded1ee4e2277d4b73ff5f2ef4dda27c37d13da901352d5005aff1382ce0",
-      "width": 2048
+      "height": 768,
+      "sha256": "8b52787b874261906483680ab96831415c6a01f722cade4a8610f14367a24428",
+      "width": 768
     }
   ]
 }
