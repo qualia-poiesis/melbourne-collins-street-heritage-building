@@ -61,13 +61,13 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 1075264,
-    "path": "\\\\?\\C:\\github\\poiesis\\melbourne-collins-street-heritage-building\\dist\\melbourne-collins-street-heritage-building.10d",
+    "path": "melbourne-collins-street-heritage-building/dist/melbourne-collins-street-heritage-building.10d",
     "sha256": "84e4e0b2cb52d222a9120208d11a5ad8baabf59fe8eea45dd023670e87ea31d6"
   },
   "textures": {
     "asset_key": "outputs/melbourne-collins-street-heritage-building.10d",
     "auto_discovered": true,
-    "hmc_path": "\\\\?\\C:\\github\\poiesis\\melbourne-collins-street-heritage-building\\dist\\melbourne-collins-street-heritage-building.hmc",
+    "hmc_path": "melbourne-collins-street-heritage-building/dist/melbourne-collins-street-heritage-building.hmc",
     "hmc_sha256": "22c5cc3b55e7cc6b5cc382b5c818f9c6a4b32792fa9ad33353e1fed648f3673f",
     "requested": 0,
     "resident": 0
